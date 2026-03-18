@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رعاية الحيوانات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>مركز رعاية الحيوانات</h1>
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#">الخدمات</a>
+<a href="#">تواصل</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>أفضل رعاية لحيوانك الأليف</h2>
+<p>نقدم خدمات متكاملة 24 ساعة</p>
+</section>
+
+<section class="services">
+<h2>خدماتنا</h2>
+<ul>
+<li>تمشية يومية</li>
+<li>رعاية بيطرية</li>
+<li>تدريب</li>
+</ul>
+</section>
+
+<footer>
+<p>© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
